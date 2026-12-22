@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://r3111453.github.io/sprout-adshield/sitemap.xml
